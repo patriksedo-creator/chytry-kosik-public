@@ -9795,5 +9795,170 @@
   "oceneni": [
    "vyber_ck"
   ]
+ },
+ {
+  "nazev": "Home Kitchen Holešovice",
+  "typ": "bistro",
+  "adresa": "Jankovcova 1596/14a, Praha 7",
+  "mesto": "Praha",
+  "lat": 50.107273,
+  "lon": 14.455048,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Dim Sum Spot Letná",
+  "typ": "restaurace",
+  "adresa": "Milady Horákové 806/29, Praha 7",
+  "mesto": "Praha",
+  "lat": 50.099474,
+  "lon": 14.429066,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Imaginární zmrzlina",
+  "typ": "zmrzlinarna",
+  "adresa": "Prvního pluku 144/14, Praha 8",
+  "mesto": "Praha",
+  "lat": 50.091736,
+  "lon": 14.442456,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Aleb Kitchen & Bar",
+  "typ": "bistro",
+  "adresa": "Londýnská 375/61, Praha 2",
+  "mesto": "Praha",
+  "lat": 50.075122,
+  "lon": 14.433253,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Slice Slice Baby",
+  "typ": "restaurace",
+  "adresa": "Dělnická 311/19, Praha 7",
+  "mesto": "Praha",
+  "lat": 50.103306,
+  "lon": 14.447168,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "BA-LĂM",
+  "typ": "kavarna",
+  "adresa": "Sokolovská 444/118, Praha 8",
+  "mesto": "Praha",
+  "lat": 50.094933,
+  "lon": 14.456051,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Kegzistence",
+  "typ": "pivnice",
+  "adresa": "Rooseveltova 4, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.748306,
+  "lon": 13.379025,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Café No Stress",
+  "typ": "pekarna",
+  "adresa": "Vězeňská 913/8, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.090341,
+  "lon": 14.421951,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Smash Burgers",
+  "typ": "restaurace",
+  "adresa": "Moravské náměstí 629/4, 602 00 Brno",
+  "mesto": "Brno",
+  "lat": 49.197257,
+  "lon": 16.607846,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Restaurant Vnuk",
+  "typ": "restaurace",
+  "adresa": "Nepasice 55, 503 46 Třebechovice pod Orebem",
+  "mesto": "Nepasice",
+  "lat": 50.208295,
+  "lon": 15.955562,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "QB Coffee Roasters",
+  "typ": "kavarna",
+  "adresa": "Veslařská 507/179, 637 00 Brno",
+  "mesto": "Brno",
+  "lat": 49.200438,
+  "lon": 16.566716,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Pickl Brno",
+  "typ": "restaurace",
+  "adresa": "Orlí 542/27, 602 00 Brno",
+  "mesto": "Brno",
+  "lat": 49.19451,
+  "lon": 16.613135,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Bistro Pacholek",
+  "typ": "bistro",
+  "adresa": "Šulcova 1630, Kladno-Kročehlavy",
+  "mesto": "Kladno",
+  "lat": 50.137846,
+  "lon": 14.118206,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Restaurace Jureček",
+  "typ": "restaurace",
+  "adresa": "Ke Koupališti 231/11, Říčany",
+  "mesto": "Říčany",
+  "lat": 50.001733,
+  "lon": 14.677886,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Buchta Dráha",
+  "typ": "kavarna",
+  "adresa": "Nádražní 418/1, Brno",
+  "mesto": "Brno",
+  "lat": 49.190666,
+  "lon": 16.613257,
+  "oceneni": [
+   "vyber_ck"
+  ]
  }
 ]
