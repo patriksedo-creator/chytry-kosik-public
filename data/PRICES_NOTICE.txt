@@ -1,0 +1,2 @@
+Ceny v prices.json jsou Chytreho kosiku (chytrykosikapp.cz), sestaveny pro vlastni aplikaci.
+Nejsou urceny ke strojovemu prebirani tretimi stranami (viz /robots.txt).

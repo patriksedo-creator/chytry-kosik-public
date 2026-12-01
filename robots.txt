@@ -1,2 +1,3 @@
+# Ceny jsou Chytreho kosiku (chytrykosikapp.cz) - data pro vlastni aplikaci.
 User-agent: *
 Disallow: /data/
