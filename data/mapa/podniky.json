@@ -10433,5 +10433,82 @@
   "oceneni": [
    "vyber_ck"
   ]
+ },
+ {
+  "nazev": "Vinařství Plenér",
+  "typ": "vinoteka",
+  "adresa": "23. dubna, Pavlov",
+  "mesto": "Pavlov",
+  "lat": 48.878062,
+  "lon": 16.676337,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Kafe Smetanka",
+  "typ": "kavarna",
+  "adresa": "náměstí Milady Horákové 622/18, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.723625,
+  "lon": 13.400035,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Birkstro",
+  "typ": "bistro",
+  "adresa": "Dřevěná 3, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.747236,
+  "lon": 13.379044,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Han.sik",
+  "typ": "restaurace",
+  "adresa": "Na Florenci 2139/2, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.088451,
+  "lon": 14.434899,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Gyros U Alibaby",
+  "typ": "rychle_obcerstveni",
+  "adresa": "J. Palacha 1636, Kladno",
+  "mesto": "Kladno",
+  "lat": 50.143223,
+  "lon": 14.094505,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Café Zastávka",
+  "typ": "kavarna",
+  "adresa": "Pasohlávky 1052",
+  "mesto": "Pasohlávky",
+  "lat": 48.902805,
+  "lon": 16.542105,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Velkolosinské pralinky",
+  "typ": "cukrarna",
+  "adresa": "Zámecká 261, Velké Losiny",
+  "mesto": "Velké Losiny",
+  "lat": 50.025431,
+  "lon": 17.030131,
+  "oceneni": [
+   "vyber_ck"
+  ]
  }
 ]
