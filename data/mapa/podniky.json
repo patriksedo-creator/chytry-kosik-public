@@ -9960,5 +9960,478 @@
   "oceneni": [
    "vyber_ck"
   ]
+ },
+ {
+  "nazev": "GamberoRosso",
+  "typ": "restaurace",
+  "adresa": "Jakubská 744/4, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.088092,
+  "lon": 14.425066,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Bakeshop Praha",
+  "typ": "pekarna",
+  "adresa": "Kozí 918/1, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.08976,
+  "lon": 14.422366,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Ty kávo!",
+  "typ": "kavarna",
+  "adresa": "Jindřicha Plachty 3163/28, Praha 5",
+  "mesto": "Praha",
+  "lat": 50.070656,
+  "lon": 14.405937,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Wine Food The Italians",
+  "typ": "restaurace",
+  "adresa": "Strakonická 948/1, Praha 5",
+  "mesto": "Praha",
+  "lat": 50.063148,
+  "lon": 14.410551,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Cafe~Cafe",
+  "typ": "kavarna",
+  "adresa": "Rytířská 10, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.084278,
+  "lon": 14.421649,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Kro Libeň",
+  "typ": "pekarna",
+  "adresa": "Boudníkova 2506/3, Praha 8",
+  "mesto": "Praha",
+  "lat": 50.10417,
+  "lon": 14.468714,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Automat Matuška",
+  "typ": "pivnice",
+  "adresa": "Dejvická 4, Praha 6",
+  "mesto": "Praha",
+  "lat": 50.098045,
+  "lon": 14.404276,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Automat Matuška",
+  "typ": "pivnice",
+  "adresa": "nám. Jiřího z Poděbrad 16, Praha 3",
+  "mesto": "Praha",
+  "lat": 50.078161,
+  "lon": 14.452136,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Bar and Books",
+  "typ": "restaurace",
+  "adresa": "Týnská 19, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.088732,
+  "lon": 14.423667,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Bar and Books",
+  "typ": "restaurace",
+  "adresa": "Mánesova 64, Praha 2",
+  "mesto": "Praha",
+  "lat": 50.077599,
+  "lon": 14.444133,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Da Pietro Grill",
+  "typ": "restaurace",
+  "adresa": "Smetanovy sady 331/4, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.745278,
+  "lon": 13.374896,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Tasca Plzeň",
+  "typ": "restaurace",
+  "adresa": "nám. Republiky 95/7, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.747702,
+  "lon": 13.378812,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Walter Mitty",
+  "typ": "kavarna",
+  "adresa": "Smetanovy sady 314/12, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.745573,
+  "lon": 13.374218,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "BRÁNA espresso bar",
+  "typ": "kavarna",
+  "adresa": "Zahradní 2833/2, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.73488,
+  "lon": 13.38854,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Fred bistro",
+  "typ": "bistro",
+  "adresa": "Bezručova 156/13, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.745486,
+  "lon": 13.376631,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Korjo-Saram",
+  "typ": "bistro",
+  "adresa": "Klatovská tř. 528/6, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.744494,
+  "lon": 13.372258,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Tele Mele Bistro",
+  "typ": "bistro",
+  "adresa": "Husova 314/1, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.745066,
+  "lon": 13.372096,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Restaurace Kořen",
+  "typ": "restaurace",
+  "adresa": "Mikulášské nám. 522/19, Plzeň",
+  "mesto": "Plzeň",
+  "lat": 49.738762,
+  "lon": 13.387969,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "SKØG Urban Hub",
+  "typ": "kavarna",
+  "adresa": "Dominikánské náměstí 187/5, Brno",
+  "mesto": "Brno",
+  "lat": 49.193968,
+  "lon": 16.60732,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Půlnapůl",
+  "typ": "kavarna",
+  "adresa": "Horní Česká 229/18, Znojmo",
+  "mesto": "Znojmo",
+  "lat": 48.85742,
+  "lon": 16.050076,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Wine Office",
+  "typ": "vinoteka",
+  "adresa": "Truhlářská 10, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.090248,
+  "lon": 14.429627,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Marthy's Kitchen U Míráku",
+  "typ": "bistro",
+  "adresa": "Francouzská 13, Praha 2",
+  "mesto": "Praha",
+  "lat": 50.074074,
+  "lon": 14.439665,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Mlékárna Kafe",
+  "typ": "kavarna",
+  "adresa": "Dolní 236, Moravská Nová Ves",
+  "mesto": "Moravská Nová Ves",
+  "lat": 48.803664,
+  "lon": 17.012908,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Restaurace Vinařství Radosti",
+  "typ": "restaurace",
+  "adresa": "Vídeňská 237/5, Mikulov",
+  "mesto": "Mikulov",
+  "lat": 48.804556,
+  "lon": 16.637763,
+  "oceneni": [
+   "gault"
+  ]
+ },
+ {
+  "nazev": "Kavárna Před - za mostem",
+  "typ": "kavarna",
+  "adresa": "Mostní 22, Kralupy nad Vltavou",
+  "mesto": "Kralupy nad Vltavou",
+  "lat": 50.243451,
+  "lon": 14.312571,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Restaurace Vinopalna",
+  "typ": "restaurace",
+  "adresa": "Školní 19, Nelahozeves",
+  "mesto": "Nelahozeves",
+  "lat": 50.261375,
+  "lon": 14.299836,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Café & Bistro Při Točně",
+  "typ": "bistro",
+  "adresa": "Hlavní 25, Velké Přítočno",
+  "mesto": "Velké Přítočno",
+  "lat": 50.117295,
+  "lon": 14.128529,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Kafe & Víno Nade Dnem",
+  "typ": "kavarna",
+  "adresa": "Třída Josefa II. 83, Horní Maršov",
+  "mesto": "Horní Maršov",
+  "lat": 50.657625,
+  "lon": 15.81976,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Chateau Petit",
+  "typ": "restaurace",
+  "adresa": "Hlohovec 16",
+  "mesto": "Hlohovec",
+  "lat": 48.780327,
+  "lon": 16.757858,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Labula",
+  "typ": "restaurace",
+  "adresa": "Korunní 819/93, Praha 3",
+  "mesto": "Praha",
+  "lat": 50.075522,
+  "lon": 14.453291,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Óda",
+  "typ": "restaurace",
+  "adresa": "Chrudimská 5, Praha 2",
+  "mesto": "Praha",
+  "lat": 50.077487,
+  "lon": 14.462081,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Yuniku Charcoal BBQ",
+  "typ": "restaurace",
+  "adresa": "Slezská 3, Praha 2",
+  "mesto": "Praha",
+  "lat": 50.076002,
+  "lon": 14.438147,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Super Panda Circus",
+  "typ": "restaurace",
+  "adresa": "Husova 257/4, Brno",
+  "mesto": "Brno",
+  "lat": 49.192785,
+  "lon": 16.605192,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Artic Bakehouse",
+  "typ": "pekarna",
+  "adresa": "Újezd 11, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.080393,
+  "lon": 14.404441,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Artic Bakehouse",
+  "typ": "pekarna",
+  "adresa": "Šumavská 22, Praha 2",
+  "mesto": "Praha",
+  "lat": 50.074936,
+  "lon": 14.444081,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Reason",
+  "typ": "restaurace",
+  "adresa": "Na Florenci 2139/2, Praha 1",
+  "mesto": "Praha",
+  "lat": 50.088451,
+  "lon": 14.434899,
+  "oceneni": [
+   "gault"
+  ]
+ },
+ {
+  "nazev": "Bistro Popie's",
+  "typ": "bistro",
+  "adresa": "Husova 52, Mikulov",
+  "mesto": "Mikulov",
+  "lat": 48.805169,
+  "lon": 16.634574,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Café & Bistro Terakota",
+  "typ": "bistro",
+  "adresa": "Pasohlávky 327",
+  "mesto": "Pasohlávky",
+  "lat": 48.902431,
+  "lon": 16.54942,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Mazel",
+  "typ": "restaurace",
+  "adresa": "Záhřebská 23/25, Praha 2",
+  "mesto": "Praha",
+  "lat": 50.07208,
+  "lon": 14.437303,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Vila 63",
+  "typ": "kavarna",
+  "adresa": "Hradešínská 1930/63, Praha 10",
+  "mesto": "Praha",
+  "lat": 50.07417,
+  "lon": 14.46008,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Bistro 60",
+  "typ": "bistro",
+  "adresa": "Šrobárova 9, Praha 3",
+  "mesto": "Praha",
+  "lat": 50.075936,
+  "lon": 14.465387,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Rodinný pivovar Zichovec",
+  "typ": "pivovar",
+  "adresa": "Zichovec 99",
+  "mesto": "Zichovec",
+  "lat": 50.272599,
+  "lon": 13.92608,
+  "oceneni": [
+   "vyber_ck"
+  ]
+ },
+ {
+  "nazev": "Na zídce",
+  "typ": "kavarna",
+  "adresa": "Lukov 103",
+  "mesto": "Lukov",
+  "lat": 48.863949,
+  "lon": 15.911044,
+  "oceneni": [
+   "vyber_ck"
+  ]
  }
 ]
