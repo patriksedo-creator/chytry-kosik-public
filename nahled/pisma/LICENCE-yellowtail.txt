@@ -1,3 +1,8 @@
+Yellowtail: Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI).
+nazev.woff2 (rodina „Yellowtail CK") je upravený výběr znaků z písma Yellowtail.
+Změna proti originálu: jen znaky názvu Chytrý košík a doplněná písmena s háčkem a čárkou
+(tools/web/pismo_nazvu.py, 30.12.2026). Licence originálu i úpravy:
+
 
                                  Apache License
                            Version 2.0, January 2004
