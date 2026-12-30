@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#150628">
+<title>Chytrý košík</title>
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:400;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:400;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Semi Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow Semi Condensed';font-style:italic;font-weight:900;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-ext-900-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Semi Condensed';font-style:italic;font-weight:900;font-display:swap;src:url(pisma/barlow-semi-condensed-latin-900-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Yellowtail';font-style:normal;font-weight:400;font-display:swap;src:url(pisma/yellowtail-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+html,body{height:100%;margin:0;background:#0b0318;color:#f6f0ff;font-family:'Barlow Semi Condensed','Arial Narrow',Arial,sans-serif}
+#root{display:flex;min-height:100%;flex-direction:column}
+#uvod{position:fixed;inset:0;z-index:100;overflow:hidden;background:linear-gradient(180deg,#1b0b4a 0%,#5a1a8a 34%,#c2267f 62%,#ff7a45 84%,#ffb347 100%);transition:opacity .45s;display:flex;align-items:center;justify-content:center;text-align:center}
+#uvod.pryc{opacity:0;pointer-events:none}
+#uvod .slunce{position:absolute;left:50%;bottom:16%;width:min(62vw,430px);aspect-ratio:1;margin-left:calc(min(62vw,430px)/-2);border-radius:50%;background:linear-gradient(180deg,#ffe66d,#ffd23f 22%,#ff8a3d 55%,#ff2e97);-webkit-mask-image:repeating-linear-gradient(0deg,transparent 0 7px,#000 7px 30px);mask-image:repeating-linear-gradient(0deg,transparent 0 7px,#000 7px 30px);opacity:.9}
+#uvod svg{position:absolute;left:0;bottom:0;width:100%;height:34vh}
+#uvod .obsah{position:relative;padding:28px 26px;border-radius:22px;background:rgba(11,3,24,.72);max-width:min(88vw,460px)}
+#uvod h1{margin:0;font-weight:900;font-style:italic;font-size:clamp(40px,7vw,64px);line-height:1;color:#fff;text-shadow:0 0 14px #ff2e97,0 0 38px #ff2e97}
+#uvod p{margin:14px 0 0;font-size:19px;line-height:1.4;color:#f6f0ff}
+#uvod .pruh{height:8px;margin-top:20px;border-radius:8px;background:#3a1168;overflow:hidden}
+#uvod .pruh i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#2de2e6,#ff2e97,#ffb347);transform:scaleX(.03);transform-origin:0 50%;transition:transform .25s}
+#uvod button{margin-top:18px;padding:12px 24px;border:0;border-radius:999px;background:#c8e84b;color:#150628;font:800 18px 'Barlow Semi Condensed',Arial,sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#uvod,#uvod .pruh i{transition:none}}
+</style>
+</head>
+<body>
+<div id="uvod" role="status" aria-live="polite">
+<div class="slunce" aria-hidden="true"></div>
+<svg viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#4a1873" d="M0 260V150h70v-40h60v60h50V80h80v90h60v-50h70v50h40V60h90v110h70v-60h60v60h50V90h80v80h60v-45h70v45h50V70h80v100h60v-60h70v60h60V95h90v75h70v90z"/><path fill="#0b0318" d="M0 260v-70h90v-35h60v35h50v-65h80v65h50v-40h70v40h60V110h60v80h80v-55h70v55h60V95h30V70h20v25h30v95h80v-45h80v45h60v-70h90v70h60v-40h70v40h50v-60h80v60h80v70z"/></svg>
+<div class="obsah"><h1>Chytrý košík</h1><p id="uvodText">Rozsvěcím město a skládám ceny…</p><div class="pruh" aria-hidden="true"><i id="uvodPruh"></i></div></div>
+</div>
+<noscript><p style="padding:24px">Chytrý košík potřebuje zapnutý JavaScript.</p></noscript>
+<div id="root"></div>
+<script>
+(function(){
+  var mapa={"recepty":"recepty.1baaea5d91.json","produkty":"produkty.2aa9556f71.json","ceny":"ceny.c41ce78c05.json","texty_1":"texty_1.7cefa0d710.json","texty_1001":"texty_1001.31e84c99f6.json","texty_1201":"texty_1201.fe098153e0.json","texty_1401":"texty_1401.93fa6c3f8c.json","texty_1601":"texty_1601.8f3c061cf9.json","texty_1801":"texty_1801.44837091ae.json","texty_20001":"texty_20001.6325aac575.json","texty_2001":"texty_2001.82f101678a.json","texty_201":"texty_201.5bd8a330c4.json","texty_20201":"texty_20201.2c260f790d.json","texty_2201":"texty_2201.192ddaf8e0.json","texty_2401":"texty_2401.7a8536c821.json","texty_2601":"texty_2601.277f6f4c2f.json","texty_2801":"texty_2801.c02bb6360b.json","texty_29001":"texty_29001.c4c4d4456e.json","texty_3001":"texty_3001.67fa522883.json","texty_3201":"texty_3201.a74e9a0089.json","texty_3401":"texty_3401.01d28b5f61.json","texty_3601":"texty_3601.ed306c51df.json","texty_4001":"texty_4001.4931cb436b.json","texty_401":"texty_401.f7d83c1188.json","texty_4201":"texty_4201.481177b7de.json","texty_4401":"texty_4401.00fe78876e.json","texty_4601":"texty_4601.fa14ae896e.json","texty_5001":"texty_5001.f519785a0a.json","texty_5201":"texty_5201.e545dc89a6.json","texty_6001":"texty_6001.d3d32e84ac.json","texty_601":"texty_601.a4bf7b7796.json","texty_6201":"texty_6201.a79676bd42.json","texty_7001":"texty_7001.664476b02c.json","texty_7201":"texty_7201.d64cecab41.json","texty_801":"texty_801.0b77072eba.json","slova":"slova.3e2087269a.json","lekce":"lekce.99ccadfe18.json","zaklad":"zaklad.7393b51a68.json","mapa":"mapa.925b31c75a.json"}, CK={data:{lekce:[]},mapa:mapa,verze:'f0947855b8'}, bezi={}, mam={};
+  window.__CK=CK;
+  function json(nazev,hlas){
+    if(!mapa[nazev]) return Promise.reject(new Error('neznámý soubor '+nazev));
+    return fetch('data/'+mapa[nazev]).then(function(r){ if(!r.ok) throw new Error(nazev+': '+r.status); return r.text(); }).then(function(t){ if(hlas) hlas(); return JSON.parse(t); });
+  }
+  /* Data, která nejsou potřeba hned: texty receptů, slova pro hledání, Škola, mapa. */
+  CK.nacti=function(nazev){
+    if(mam[nazev]) return Promise.resolve();
+    if(!bezi[nazev]) bezi[nazev]=json(nazev).then(function(d){ mam[nazev]=1; if(nazev==='lekce') Array.prototype.push.apply(CK.data.lekce,d); else CK.data[nazev]=d; },function(e){ bezi[nazev]=null; throw e; });
+    return bezi[nazev];
+  };
+  var pruh=document.getElementById('uvodPruh'), text=document.getElementById('uvodText'), hotovo=0;
+  function krok(){ hotovo++; pruh.style.transform='scaleX('+Math.min(1,hotovo/6)+')'; }
+  CK.uvodPryc=function(){ var u=document.getElementById('uvod'); if(!u) return; u.className='pryc'; setTimeout(function(){ if(u.parentNode) u.parentNode.removeChild(u); },500); };
+  function potiz(){
+    text.textContent='Data se nepodařilo stáhnout. Zkontroluj připojení a zkus to znovu.';
+    if(document.getElementById('znovu')) return;
+    var b=document.createElement('button'); b.id='znovu'; b.type='button'; b.textContent='Zkusit znovu'; b.onclick=function(){ location.reload(); };
+    text.parentNode.appendChild(b);
+  }
+  CK.potiz=potiz;
+  var predem=document.createElement('link'); predem.rel='preload'; predem.as='script'; predem.href='_expo/static/js/web/index-4bdaf01b81839c7203836fd2a17fafca.js'; document.head.appendChild(predem);
+  Promise.all(['recepty','produkty','ceny','zaklad'].map(function(n){ return json(n,krok); })).then(function(d){
+    CK.data.recepty=d[0]; CK.data.produkty=d[1]; CK.data.ceny=d[2];
+    for(var k in d[3]) CK.data[k]=d[3][k];
+    var s=document.createElement('script'); s.src='_expo/static/js/web/index-4bdaf01b81839c7203836fd2a17fafca.js'; s.onload=krok; s.onerror=potiz; document.body.appendChild(s);
+  }).catch(potiz);
+})();
+</script>
+</body>
+</html>

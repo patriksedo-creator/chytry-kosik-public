@@ -1,23 +1,9 @@
-# chytry-kosik-public
+# Chytrý košík: veřejné soubory
 
-Chytrý košík - public docs (Privacy Policy, Terms of Service, landing page).
+Obsah webu chytrykosikapp.cz: titulní stránka, ochrana údajů, podmínky, ceny pro aplikaci
+a náhled webové verze ve složce `nahled/`.
 
-🌐 **Live:** [chytrykosikapp.cz](https://chytrykosikapp.cz)
+Soubory vznikají automaticky z hlavního projektu, ručně je neupravujeme. Texty, recepty,
+obrázky a data nejsou volně k dalšímu použití.
 
-## Obsah
-
-| Soubor | URL po deploy | Popis |
-|---|---|---|
-| `index.html` | `/` | Landing page Chytrý košík |
-| `privacy.html` | `/privacy` | Zásady ochrany osobních údajů (GDPR-compliant, v1.1 Firebase) |
-| `terms.html` | `/terms` | Podmínky používání (v1.1 Firebase) |
-| `_headers` | - | Cloudflare Pages config (security headers + cache) |
-
-## Hosting
-
-Deploy přes Cloudflare Pages s GitHub auto-deploy, doména u Forpsi.
-
-## Provozovatel
-
-Patrik Šedo, Praha, Česká republika  
-E-mail: [patrik@chytrykosikapp.cz](mailto:patrik@chytrykosikapp.cz)
+Kontakt: info@chytrykosikapp.cz
